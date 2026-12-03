@@ -19,3 +19,5 @@ allowing for very simple and painless installation and flexible use.
 ## Project page
 
 You can find the project page on [projects.ez.no](http://projects.ez.no/ngopengraph)
+
+**Official status:** Officially Approved for Exponential 6.
