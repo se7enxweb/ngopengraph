@@ -1,6 +1,6 @@
 {
-    "name": "netgen/ngopengraph",
-    "description": "Netgen Open Graph is an extension for eZ Publish CMS that allows simple integration with Open Graph protocol, either official or compatible with Facebook.",
+    "name": "se7enxweb/ngopengraph",
+    "description": "Adds Open Graph metadata to Exponential pages for Facebook and other services.",
     "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [

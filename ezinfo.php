@@ -29,7 +29,7 @@ class ngOpenGraphInfo
     static function info()
     {
         return array( 'Name'      => '<a href="http://projects.ez.no/ngopengraph">Netgen Open Graph</a> extension',
-                      'Version'   => '1.4',
+                      'Version'   => '1.5',
                       'Official status'   => 'Approved',
                       'Copyright' => 'Copyright (C) 2013 Netgen d.o.o. Croatia',
                       'License'   => 'GNU General Public License v2.0',
